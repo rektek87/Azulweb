@@ -1,10 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Azulweb</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AZUL // Deterministic AI Governance</title>
+    <style>
+        :root {
+            --bg-deep: #020813;
+            --royal-azul: #0055FF;
+            --h2o-cyan: #00E5FF;
+            --text-main: #E6F4FF;
+            --text-muted: #88A8CC;
+            --glass-bg: rgba(4, 18, 42, 0.7);
+            --glass-border: rgba(0, 229, 255, 0.25);
+        }
+
+        body {
+            background-color: var(--bg-deep);
+            color: var(--text-main);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--glass-border);
+            padding-bottom: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .brand {
+            font-weight: 700;
+            letter-spacing: 0.1rem;
+            color: var(--h2o-cyan);
+        }
+
+        .hero {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            padding: 3rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        h1 {
+            color: #FFFFFF;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 0 10px rgba(0, 229, 255, 0.3);
+        }
+
+        .tagline {
+            color: var(--h2o-cyan);
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            color: var(--h2o-cyan);
+            margin-top: 0;
+        }
+
+        .cta-btn {
+            background: var(--royal-azul);
+            color: #FFFFFF;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+    </style>
 </head>
 <body>
-  <h1>Hello, Azulweb</h1>
+    <div class="container">
+        <header>
+            <div class="brand">ASUL // OzoASI Core</div>
+            <div>STATUS: DETERMINISTIC</div>
+        </header>
+
+        <section class="hero">
+            <h1>Deterministic AI Governance</h1>
+            <p class="tagline">Intelligence may propose. Governance authorizes. Execution remains bounded.</p>
+            <p>Built for Asymptotic Zero P-Doom. Engineering safeguards from the ground up.</p>
+        </section>
+
+        <section class="grid">
+            <div class="card">
+                <h3>Executive Leadership</h3>
+                <p><strong>Eric Miller Lee</strong><br>Chief Executive Officer</p>
+                <p><strong>Huỳnh Trọng Phú</strong><br>CTO APEX MAX, President & CFO</p>
+            </div>
+            
+            <div class="card">
+                <h3>Physical & Life Integration</h3>
+                <p><strong>Thomas Fazekas</strong><br>Chief Physicus Officer, H2O</p>
+                <p>Applying water-purity and life-preservation principles to system architectures.</p>
+            </div>
+
+            <div class="card">
+                <h3>Core Charter</h3>
+                <p>Establishing verifiable provenance. Every execution ray must pass through strict fail-closed gating.</p>
+            </div>
+        </section>
+
+        <section class="card" style="text-align: center;">
+            <h2>Integrated Operations</h2>
+            <p>Ready for asset layering: CSS overrides, portrait inserts, and operational modules.</p>
+            <button class="cta-btn" onclick="alert('System Ready')">Initialize Protocol</button>
+        </section>
+    </div>
 </body>
 </html>
