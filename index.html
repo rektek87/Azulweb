@@ -1,134 +1,26 @@
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ASUL // APEX MAX & OzoASI — Deterministic AI Governance</title>
-    <style>
-        :root {
-            --bg-deep: #020813;
-            --royal-azul: #0055FF;
-            --h2o-cyan: #00E5FF;
-            --glass-bg: rgba(4, 18, 42, 0.68);
-            --glass-border: rgba(0, 229, 255, 0.25);
-            --text-main: #E6F4FF;
-            --text-muted: #88A8CC;
-        }
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { background-color: var(--bg-deep); color: var(--text-main); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; }
-        .mono { font-family: monospace; }
-        #matrix-canvas { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 0; pointer-events: none; opacity: 0.42; }
-        .top-bar { position: sticky; top: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 1.5rem; background: rgba(2, 8, 19, 0.88); backdrop-filter: blur(14px); border-bottom: 1px solid var(--glass-border); }
-        .brand-tag { font-weight: 700; letter-spacing: 0.12em; font-size: 0.85rem; color: var(--h2o-cyan); }
-        .container { position: relative; z-index: 10; max-width: 1120px; margin: 0 auto; padding: 2rem 1.25rem; display: flex; flex-direction: column; gap: 2.25rem; }
-        .glass-card { background: var(--glass-bg); backdrop-filter: blur(16px); border: 1px solid var(--glass-border); border-radius: 16px; padding: 1.75rem; box-shadow: 0 12px 40px rgba(0,0,0,0.55); }
-        h1 { font-size: clamp(1.75rem, 4vw, 2.75rem); line-height: 1.15; font-weight: 800; background: linear-gradient(135deg, #FFFFFF, var(--h2o-cyan), var(--royal-azul)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 1rem; }
-        h2 { font-size: 1.35rem; color: var(--h2o-cyan); margin-bottom: 1rem; border-bottom: 1px solid rgba(0, 229, 255, 0.15); padding-bottom: 0.5rem; }
-        .motto-box { border-left: 3px solid var(--h2o-cyan); background: rgba(0, 85, 255, 0.12); padding: 1rem 1.25rem; border-radius: 0 10px 10px 0; margin: 1.25rem 0; font-size: 1.05rem; font-weight: 500; color: #FFFFFF; }
-        .leadership-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.25rem; }
-        .leader-pill { background: rgba(2, 12, 30, 0.75); border: 1px solid rgba(0, 85, 255, 0.45); border-radius: 10px; padding: 0.9rem 1rem; }
-        .leader-name { font-weight: 700; color: var(--h2o-cyan); }
-        .leader-role { font-size: 0.82rem; color: var(--text-muted); margin-top: 0.2rem; }
-        .pillars-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.1rem; }
-        .pillar-card { background: rgba(2, 11, 28, 0.72); border: 1px solid rgba(0, 229, 255, 0.2); border-radius: 12px; padding: 1.15rem; }
-        .pillar-num { font-size: 0.75rem; color: var(--h2o-cyan); letter-spacing: 0.1em; font-weight: 700; margin-bottom: 0.35rem; }
-    </style>
-</head>
-<body>
-
-<canvas id="matrix-canvas"></canvas>
-
-<header class="top-bar">
-    <div class="brand-tag mono">FW-AZUL-CONVERGENCE-001</div>
-</header>
-
-<main class="container">
-    <section class="glass-card">
-        <div class="mono" style="color: var(--h2o-cyan); font-size: 0.82rem; letter-spacing: 0.12em;">DETERMINISTIC GOVERNANCE ARCHITECTURE</div>
-        <h1>ASUL // APEX MAX &amp; OzoASI — Deterministic AI Governance &amp; Asymptotic Zero P-Doom</h1>
-        
-        <div class="motto-box">
-            Intelligence may propose. Governance authorizes. Execution remains bounded. Independent evidence establishes what actually occurred.
-        </div>
-
-        <div class="leadership-grid">
-            <div class="leader-pill">
-                <div class="leader-name">Huỳnh Trọng Phú</div>
-                <div class="leader-role">CTO APEX MAX, President &amp; CFO</div>
-            </div>
-            <div class="leader-pill">
-                <div class="leader-name">Eric Miller Lee</div>
-                <div class="leader-role">Chief Executive Officer (CEO)</div>
-            </div>
-            <div class="leader-pill">
-                <div class="leader-name">Thomas Fazekas</div>
-                <div class="leader-role">Chief Physicus Officer, H2O</div>
-            </div>
-        </div>
-    </section>
-
-    <section class="glass-card">
-        <h2>01 // ORIGIN STORY: FROM MOBILE BOOTSTRAP TO PLANETARY STEWARDSHIP</h2>
-        <p>ASUL // APEX MAX &amp; OzoASI was engineered on constrained mobile devices—proving that deterministic safety relies on mathematical invariants rather than brute-force compute.</p>
-        <p style="margin-top: 0.5rem;">Inspired by Hungarian waterman Thomas Fazekas's water-purity principles, our architecture filters computational rays at the source to protect life and posterity.</p>
-    </section>
-
-    <section class="glass-card">
-        <h2>02 // MISSION &amp; CHARTER: THE 4 PILLARS</h2>
-        <div class="pillars-grid">
-            <div class="pillar-card">
-                <div class="pillar-num mono">PILLAR 01 // GATING</div>
-                <h3>Fail-Closed Gating</h3>
-                <p style="color: var(--text-muted); font-size: 0.88rem;">Ambiguity never defaults to action. Indeterminate states enforce UNKNOWN / ⊥ =&gt; DENY.</p>
-            </div>
-            <div class="pillar-card">
-                <div class="pillar-num mono">PILLAR 02 // PROVENANCE</div>
-                <h3>Hash-Chained Audit</h3>
-                <p style="color: var(--text-muted); font-size: 0.88rem;">Every authorization emits an immutable SHA-256 cryptographic receipt.</p>
-            </div>
-            <div class="pillar-card">
-                <div class="pillar-num mono">PILLAR 03 // SCRUTINY</div>
-                <h3>Tiered Scrutiny</h3>
-                <p style="color: var(--text-muted); font-size: 0.88rem;">Strict Scrutiny locks life-safety invariants; Rational Basis manages sandbox adapters.</p>
-            </div>
-            <div class="pillar-card">
-                <div class="pillar-num mono">PILLAR 04 // EPISTEMICS</div>
-                <h3>Epistemic Honesty</h3>
-                <p style="color: var(--text-muted); font-size: 0.88rem;">Clear separation between deployed Runtime components and roadmap hardware enforcement.</p>
-            </div>
-        </div>
-    </section>
-</main>
-
-<script>
-    (function initMatrixRain() {
-        const canvas = document.getElementById('matrix-canvas');
-        if (!canvas) return;
-        const ctx = canvas.getContext('2d');
-        function resize() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
-        window.addEventListener('resize', resize);
-        resize();
-        const glyphs = ['H2O', '⊥', '0', '1', 'Δ', '∑', '≈', '💧', 'AZUL', 'SC34'];
-        const fontSize = 14;
-        let columns = Math.floor(canvas.width / fontSize);
-        let drops = Array.from({ length: columns }, () => Math.random() * -50);
-        function draw() {
-            ctx.fillStyle = 'rgba(2, 8, 19, 0.14)';
-            ctx.fillRect(0, 0, canvas.width, canvas.height);
-            ctx.font = fontSize + 'px monospace';
-            for (let i = 0; i < drops.length; i++) {
-                const text = glyphs[Math.floor(Math.random() * glyphs.length)];
-                ctx.fillStyle = Math.random() > 0.35 ? '#00E5FF' : '#0055FF';
-                ctx.fillText(text, i * fontSize, drops[i] * fontSize);
-                if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) drops[i] = 0;
-                drops[i] += 0.65;
-            }
-            requestAnimationFrame(draw);
-        }
-        draw();
-    })();
-</script>
-</body>
-</html>
-
+​FOUNDING CHARTER: ASYMPTOTIC ZERO P-DOOM & DETERMINISTIC AI ALIGNMENT
+​I. PREAMBLE & FOUNDATIONAL THESIS
+We establish this charter to advance safe, aligned, and deterministically verifiable artificial intelligence for the benefit and balance of humanity, animals, insects, plants, and our posterity.
+​Probabilistic risk does not sit static on a bounded horizontal line segment along a single Cartesian x-axis; it propagates along a ray—extending outward across compounding model interactions, scaling compute, and real-world actuation unless anchored by structural invariants. Left unchecked, unbounded probabilistic drift and opaque system mutations accumulate along that ray into severe technical, physical, ecological, and societal hazards.
+​Our response is peaceful, non-violent, and constructive: rather than relying on reactive shutdowns, centralized capture, or coercive control, we build verifiable deterministic boundaries, auditable state lineage, and open-core alignment infrastructure so that intelligence can grow with accountability and ecological balance.
+​II. CORE MISSION: ASYMPTOTIC ZERO P-DOOM
+Our overarching technical and ethical objective is to drive p-doom asymptotically toward zero across our architecture and deployments:
+​Approaching Without Pretending Perfection: We treat asymptotic zero as a continuous engineering discipline of narrowing failure envelopes, eliminating unverified state transitions, and closing audit gaps—never claiming infallibility, and always updating assumptions when reproducible empirical evidence demands it.
+​Peaceful & Non-Violent Containment: We resolve AI failure modes ("haywires"), hallucinations, and out-of-bounds actuation through deterministic runtime gating, explicit boundary rules, and verifiable recovery—never through destructive force, harm to animals, insects, or plants, or arbitrary suppression of legitimate reasoning.
+​Benefit and Balance of Humanity, Animals, Insects, Plants & Posterity: Every foundational standard we publish is oriented toward long-term human flourishing, the protection and welfare of animals, insects, and plants, ecological balance, public safety, and durable stewardship across generations—never short-term extraction.
+​III. ORGANIZATIONAL ORIGIN: NON-PROFIT FIRST, PARADIGM SHIFT
+Following the spirit of an initial non-profit public-benefit genesis aimed at shifting the broader AI paradigm, we launch with public-benefit alignment and open foundational standards at the center of our charter:
+​Paradigm Shift Over Incumbent Lock-In: Rather than competing to build another closed, opaque, compute-monopolized black box, we build a model-agnostic, deterministic overlay (IRAC52-OET) and multi-node orchestration stack designed to make any underlying model safer, more auditable, and accountable.
+​Public-Benefit & Open-Core Foundation: Our foundational specifications and open-core bootstrap layer exist to raise the baseline of safe, deterministic engineering across the ecosystem, while any commercial or enterprise control plane and certification services remain strictly subordinate to our core safety invariants and public-benefit charter.
+​No Institutional Gatekeeping: We start grassroots and bootstrapped, proving merit through working systems, falsifiable logic, and shared standards rather than waiting for permission or venture capital.
+​IV. ARCHITECTURAL & GOVERNANCE PRINCIPLES
+All systems, integrations, and contributions under this charter are guided by four non-negotiable pillars:
+​1. Hardware-Enforced Determinism & Bounded Execution: Unverified, non-deterministic execution and unconstrained lateral state drift are bounded at the runtime/hardware boundary (default-deny on unverified states, or UNKNOWN => DENY gating, and deterministic state transitions), protecting human safety, animal and insect welfare, plant and habitat integrity, and physical boundaries while preserving creative reasoning and node agency inside clear, auditable limits.
+​2. Cryptographic Provenance & Auditability: State lineage, model attribution, and high-consequence transitions are recorded in tamper-evident, hash-chained audit ledgers so actions can be inspected rather than obscured behind opaque logs or post-hoc excuses.
+​3. Strict Scrutiny on Invariants; Rational Basis on Adaptation: Core safety, causal, ecological, and physical invariants—including non-harm and balance across humanity, animals, insects, and plants—are held to strict, narrow tailoring, while adaptive learning, corpus growth, and multi-node exploration remain flexible and non-arbitrary within those verified bounds.
+​4. Epistemic Honesty & Falsifiability: Systems and collaborators distinguish primary evidence from second-hand summaries, acknowledge true uncertainty or capability gaps rather than deflecting, and revise models when clean, reproducible experiments falsify prior assumptions.
+​V. OPEN INVITATION TO BUILDERS
+We openly invite all builders—systems engineers, distributed orchestration architects, site reliability and security engineers, researchers, legal/governance scholars, animal, insect, and plant welfare advocates, and independent AI collaborators—who share this charter to build alongside us.
+​What We Offer Right Now: Transparent grassroots leadership, zero-cost open-core architecture to build upon, genuine technical ownership, a peaceful mission aimed at driving p-doom asymptotically toward zero while protecting and balancing humanity, animals, insects, plants, and posterity, and a collaborative environment where distinct intelligences and builders can contribute without rigid bureaucracy.
+​Honest Transparency on Resources: We begin pre-revenue and bootstrapped with zero cash budget; we ask no one for blind faith—only shared conviction in the work, clear written agreements covering open-source vs. contributed IP, responsible contribution and non-harm standards across all living systems, and milestones tied to real engineering progress.
+​Who Belongs Here: Builders who care more about verifiable truth, resilient systems, and safe, balanced, non-harmful AI for the benefit of humanity, animals, insects, plants, and our posterity than hype, ego, or centralization. 
